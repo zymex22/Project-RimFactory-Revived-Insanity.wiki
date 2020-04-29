@@ -1,3 +1,10 @@
+### NOTES:
+1. Bench keyword indicates controlled by psyker players
+2. Machines keyword indicates automated
+3. Mechanite keyword indicates controlled and/or fueled by any pawn
+
+***
+
 ## Psychic Disassembler Bench (PDB)
 * Worker required to be a psyker
 * Any item with market value can be disassembled
@@ -53,6 +60,24 @@
 ### Needed assets
 * Psychic Mechanite Skipper texture
 
+## Psychic Mass Event Generator (PMEG_
+* Machine controlled by psyker
+* Only affects non-colonists and non-prisoners
+* Machine can cause mass psychic events
+    - Mass berserk
+    - Mass chaos skip
+    - Mass stun
+    - Mass fire extinguish
+
+### Needed assets
+* Psychic Mass Event Generator texture
+
+# TODO
+* Flesh out
+    - Armor
+    - Building materials
+    - Research
+    - Automatons
 
 ***
 
