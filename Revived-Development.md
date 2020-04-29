@@ -52,3 +52,23 @@
 
 ### Needed assets
 * Psychic Mechanite Skipper texture
+
+
+***
+
+### Brainstorming
+* Power generation using a Psyker to charge a battery at a psychic mechanite power generator.
+* Equivalent Exchange. Use psychic mechanites to convert items from one thing to another using a Psyker at a bench.
+* Weather manipulation (control fog, rain, thunder/lightning, toxic fallout, volcanic winter, tornados)
+* Pawn teleporters
+* Map-wide psychic powers (machine, controlled by a psyker, that can do things like mass-chaos skip, mass-berserk, etc)
+* New material to get rid of paperclips as well as X/Y/Z composites. (Psychic mechanite nematodes. Essentially midichlorians)
+* Psychic mechanite armor (Boost psychic ability threshold of psykers)
+* Psychic mechanite building materials (Boost psychic ability threshold of nearby psykers)
+* MASSIVE research sink. Treats spacer level research speed like it were Tribal
+* Psychic mechanite quantum linkable research computer. Improves research speed only for psyker researchers.
+* New psychic ability - Put out all fires on map
+* Psychic mechanite Batteries that have circuit breakers integrated
+* Construct psyker automaton (pawn that sits at psyker-needed benches to preform tasks only psykers can do)
+
+
